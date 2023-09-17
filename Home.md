@@ -6,3 +6,4 @@
 **Here are the learning logs ** from Lateefah Collingwood DSF Fall 2023.
 
 
+Updated 9/17/2023
