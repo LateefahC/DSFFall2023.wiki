@@ -1,11 +1,13 @@
 ### Rose: 
-The first thing that went very well this week was learning about the online Data Science Resources that are available to us. Also, learning about the different AI technology was helpful for opening my eyes to how these tools can be useful in the academic setting. 
+The first thing that went very well this week was learning about the online _**Data Science Resources**_ that are available to us. Also, learning about the different _**AI technology**_ was helpful for opening my eyes to how these tools can be useful in the academic setting. This is a mental shift for me.
+The highlight from the Foss session this week was learning the **importance of a good project management plan** and having the opportunity to explore the components of a good plan.
+
 ### Bud: 
-I would identify Data Management and Data Management Plans as buds for this week. This is definitely an area that I need to delve into a bit more to build a deeper understanding. Data management during my dissertation period was fairly minimal and somewhat archaic.
+As a novice in this arena, I am looking forward to building a deeper understanding of how to best apply the content that we are learning into my work. 
 
 ### Thorn: 
-No new thorns this week. Git Hub and coding are still the prevailing thorns at this point however, they are not impossible, I just need to keep working on them until they become hard wired.  
+My challenge this week was trying to work on a project plan for a project that is not yet fully worked out. Nothing is 100% clear at the moment but progress is being made.   
 
 ### Additional Thoughts:
-My additional thought for this week is that I need to go into Git hub regularly to become more competent in its use. The same is true for coding, it has to be used regularly so that I can feel more confident with it. 
+My thought for this week is that I am acquiring new and different tools that are challenging me to see my work through different lens.
 **** 
