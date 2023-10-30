@@ -1,5 +1,5 @@
 ### Rose: 
-The highlight for me this week was the presentation on Clinical Research by Sarah Yates. Until this past week, I was still trying to visualize how this would all fit into my work as a Nursing Professor and aspiring researcher in the health profession. Hearing about Sara's work with human subjects data was a ray of sunshine and is helping me to think differently.
+The highlight for me this week was the presentation on Clinical Research by Sarah Yates. Until this past week, I was still trying to visualize how this would all fit into my work as a Nursing Professor and aspiring researcher in the health profession. Hearing about Sara's work with human subjects data was a ray of sunshine and is helping me to think differently. The Foss highlight was learning about containers which were completely new to me and very interesting.
 
 ### Bud: 
 I will be joining a research study team and I am looking forward to using some of the information learned in this program to support my new endeavor. 
